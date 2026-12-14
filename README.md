@@ -2,14 +2,14 @@
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
+![Assembly](https://img.shields.io/badge/assembly-%23000000.svg?style=for-the-badge)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 
-[Project Report](https://github.com/elioaboufarhat/automatic-fpga-acceleration/blob/main/BEng_Final_Report.pdf)
+[Project report](Final_Report.pdf) · [Poster](poster.pdf)
 
 ## Description
 
-This public GitHub repository contains a research project that explores the application of machine learning techniques to identify patterns within C compiled assembly code. The primary objective of this project is to leverage these identified patterns and outsource repetitive code segments to Field-Programmable Gate Arrays (FPGAs) for hardware acceleration, leading to improved performance in specific computing tasks.
+This repository contains a research project that explores the application of machine learning techniques to identify patterns within C compiled assembly code. The primary objective of this project is to leverage these identified patterns and outsource repetitive code segments to Field-Programmable Gate Arrays (FPGAs) for hardware acceleration, leading to improved performance in specific computing tasks.
 
 ### Background
 
@@ -36,9 +36,9 @@ This repository contains the following files and directories:
       │   ├── data_generation           # Data Generation & Image Generation
       │         ├── 12f1840             # PIC Processor "12f1840" Compiled Assembly Files
       │         ├── cGen                # Python functions for common algorithms/problems C code generation
-      │         ├── Reports             # Output Microship Software Files
+      │         ├── Reports             # Microchip compiler output files
       │         ├── ... .py             # Python files for pipeline
-      │   ├── ml                        # functions responsible for data generation
+      │   ├── ml                        # CNN data preparation, training and inference
       │         ├── data.py             # Data Preparation Class for Training
       │         ├── model.py            # Model Class Initialisation
       │         ├── training.py         # Training of CNN - Algorithm
@@ -59,7 +59,5 @@ This project is licensed under the [MIT License](LICENSE).
 
 ### Contact
 
-If you have any questions or suggestions regarding the project, feel free to contact the project maintainers:
-
-- Elias Abou Farhat: aboufarhatelio@hotmail.com
+Questions or suggestions: Elias Abou Farhat, elias@elicitlabs.ai
 
